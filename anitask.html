@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task for animation</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100vh;
+            width: 100vw;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .inner{
+            height: 300px;
+            width: 600px;
+            background-color: white;
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            text-shadow: 3px 4px 3px grey;
+            text-transform: uppercase;
+            padding: 200px;
+            
+        }
+        .box{
+            animation: moveY 1s ease-in infinite alternate;
+        }
+
+        #div2{
+            animation-delay: 0.1s;
+        }
+        
+        #div3{
+            animation-delay: 0.2s;
+        }
+        
+        #div4{
+            animation-delay: 0.3s;
+        }
+        
+        #div5{
+            animation-delay: 0.4s;
+        }
+        
+        #div6{
+            animation-delay: 0.5s;
+        }
+        @keyframes moveY {
+            from{
+                transform: translateY(-100px);
+            }
+            to{
+                transform: translateY(100px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="inner">
+            <div class="box" id="div1"><h1>r</h1></div>
+            <div class="box" id="div2"><h1>a</h1></div>
+            <div class="box" id="div3"><h1>m</h1></div>
+            <div class="box" id="div4"><h1>e</h1></div>
+            <div class="box" id="div5"><h1>s</h1></div>
+            <div class="box" id="div6"><h1>h</h1></div>
+        </div>
+    </div>
+</body>
+</html>
